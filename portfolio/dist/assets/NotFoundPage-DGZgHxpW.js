@@ -1,0 +1,1 @@
+import{j as e}from"./motion-BgCbccYf.js";import"./vendor-DghaKJPf.js";function r(){return e.jsxs("div",{className:"page-shell not-found",children:[e.jsx("h1",{children:"Page introuvable"}),e.jsx("p",{children:"Le lien ne correspond a aucun membre du club."}),e.jsx("a",{href:"#/",className:"cta-link",children:"Retour a la page principale"})]})}export{r as default};
